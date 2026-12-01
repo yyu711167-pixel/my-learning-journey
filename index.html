@@ -100,10 +100,12 @@ body.active-sea .card {
     }
 
     50% {
-        transform: translate(70px, 10px);
-    }
+    transform: translate(var(--distance), 10px);
+}
+        
 
-    75% {
+
+ 75% {
         transform: translate(30px, 20px);
     }
 
@@ -116,6 +118,7 @@ body.active-sea .card {
     display: inline-block;
     animation: swimming 4s ease-in-out infinite;
     animation-direction: alternate;
+    --distance: 70px;
 }
     #fishGarden {
     position: relative;
